@@ -1,0 +1,2 @@
+export 'package:wangku/services/reports/report_export_service_io.dart'
+    if (dart.library.html) 'report_export_service_web.dart';
